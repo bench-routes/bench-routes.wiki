@@ -9,7 +9,7 @@ This document aims to cover the ideas that are participating in Google Summer of
 
 ## Implement alerting based on the conditions/thresholds in Bench-routes.
 
-**Mentors:** 
+**Mentors:** Muskan Khedia, Aquib Baig
 
 **Required skills:** Golang
 
@@ -21,7 +21,7 @@ For the initial implementation, alerting via sending mails should be supported a
 
 ## Revamping the UI
 
-**Mentors:** 
+**Mentors:** Muskan Khedia
 
 **Required skills:** React
 
@@ -29,7 +29,7 @@ For the initial implementation, alerting via sending mails should be supported a
 
 ## Design of Scheduler for scheduling jobs and go-routines
 
-**Mentors:** 
+**Mentors:** Muskan Khedia, Aquib Baig
 
 **Required skills:** Golang, Job scheduling algorithms
 
@@ -41,10 +41,15 @@ For reference, see https://github.com/bamzi/jobrunner.
 
 ##  Collector integration with dashboard
 
-**Mentors:** 
+**Mentors:** Muskan Khedia, Aquib Baig
 
-**Required skills:** Golang React
+**Required skills:** Golang, React
 
 **Explanation:** Bench-Routes takes the help of collectors to get more/detailed insights into a system. Currently, the implemented collectors are process collector (helps monitor a process), journal collector (helps monitor events by systemd) and system collector (monitoring system-level information like CPU, memory, disk, etc). Some of these collectors are always in an enabled state and the remaining are not enabled, depending upon their particular use-case. 
 
 The aim of this idea is to implement collectors as a pluggable option so that users can enable or disable them, right from the user-interface. This will help them ease the work and offer better user-experience.
+
+## Mentors Contact Info:
+
+* Muskan Khedia (muskan.khedia2000@gmail.com)
+* Aquib Baig (aquibbaig97@gmail.com)
