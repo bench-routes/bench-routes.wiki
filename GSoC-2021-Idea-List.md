@@ -21,11 +21,11 @@ For the initial implementation, alerting via sending mails should be supported a
 
 ## Revamping the UI
 
-**Mentors:** Muskan Khedia, Harkishen Singh
+**Mentors:** Muskan Khedia, Aquib Baig
 
 **Required skills:** React
 
-**Explanation:** The current UI of Bench-Routes is implemented using material-UI in react. This is great but seeing the needs of the project, it would be a lot better to re-implement with a user-interface that occupies lesser space and is more compact to look at. Also, the current implementation is unmaintainable due to the complex code design. The newer implementation should be designed in a way that it is easier to maintain and modular to expand with additional components. Students are welcomed to use their own libraries in which they are comfortable.
+**Explanation:** The current UI of Bench-Routes is implemented using material-UI in react. This is great but seeing the needs of the project, it would be a lot better to re-implement with a user-interface that occupies lesser space and is more compact to look at. Also, the current implementation is unmaintainable due to the complex code design. The newer implementation should be designed in a way that it is easier to maintain and modular to expand with additional components. Students are welcomed to use their libraries in which they are comfortable.
 
 ## Design of Scheduler for scheduling jobs and go-routines
 
@@ -41,13 +41,43 @@ For reference, see https://github.com/bamzi/jobrunner.
 
 ##  Collector integration with dashboard
 
-**Mentors:** Muskan Khedia, Aquib Baig, Harkishen Singh
+**Mentors:** Muskan Khedia, Aquib Baig
 
 **Required skills:** Golang, React
 
-**Explanation:** Bench-Routes takes the help of collectors to get more/detailed insights into a system. Currently, the implemented collectors are process collector (helps monitor a process), journal collector (helps monitor events by systemd) and system collector (monitoring system-level information like CPU, memory, disk, etc). Some of these collectors are always in an enabled state and the remaining are not enabled, depending upon their particular use-case. 
+**Explanation:** Bench-Routes takes the help of collectors to get more/detailed insights into a system. Currently, the implemented collectors are process collector (helps monitor a process), journal collector (helps monitor events by systemd) and system collector (monitoring system-level information like CPU, memory, disk, etc). Some of these collectors are always enabled and the remaining are not enabled, depending upon their particular use-case. 
 
-The aim of this idea is to implement collectors as a pluggable option so that users can enable or disable them, right from the user-interface. This will help them ease the work and offer a better user-experience.
+This idea aims to implement collectors as a pluggable option so that users can enable or disable them, right from the user-interface. This will help them ease the work and offer a better user experience.
+
+## Bench-CLI
+
+**Mentors:** Harkishen Singh
+
+**Required skills**: Golang
+
+**Explanation**: This idea aims to develop a command-line interface for Bench-Routes. This will be handy for a host of reasons. Some of them include:
+1. Scraped information of monitored targets in Bench-Routes are saved as time-series. These are shown in graphs at present. The tool will help query values via CLI and show results in tabular form for various queries. This will help with viewing data in better granularity.
+2. Get the list of `DOWN` or `UP` targets.
+3. Bulk import of targets using Postman's export file.
+4. Create tsdb dumps in `CSV`, `JSON`, `YAML` files
+
+Feel free to propose more feature that you think is helpful to the project.
+
+## Make Bench-Routes run on Windows
+
+**Mentors:**
+
+**Required skills:** Golang
+
+**Explanation:** Bench-Routes currently runs well on Linux and Mac distributions. But the same is not true. It will be nice for the project to support running on a Windows environment. This will require thorough research of unsupported parts in Windows done by Bench-Routes and re-writing those components to run on Windows natively.
+
+## Make current metrics work on more OS platforms
+
+**Mentors:** Harkishen-Singh
+
+**Required skills:** Golang
+
+**Explanation:** Bench-Routes uses custom metrics to get information on the host system. This works well for Linux only. Metrics should be made supported on other OS systems like Mac and Windows. A way to do this would be using a cross-compatible library than running shell commands in the shell. If some metric does not work on a system, then it should not block Bench-Routes, rather warn and move ahead.
 
 ## Mentors Contact Info:
 
