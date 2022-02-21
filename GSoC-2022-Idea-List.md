@@ -6,29 +6,29 @@ This document aims to cover the ideas that are participating in Google Summer of
 
 # Ideas
 
-## Revamping the UI
+## Update data fetching service using react query
 
 **Mentors:** Muskan Khedia, Aquib Baig
 
 **Required skills:** React
 
-**Explanation:** The current UI of Bench-Routes is implemented using material-UI in react. This is great but seeing the needs of the project, it would be a lot better to re-implement with a user interface that occupies lesser space and is more compact to look at. Also, the current implementation is unmaintainable due to the complex code design. The newer implementation should be designed in a way that it is easier to maintain and modular to expand with additional components. Students are welcome to use their libraries in which they are comfortable.
+**Explanation:** Currently, we have a reusable fetch service for data-fetching in the dashboard. Since we would deal with large lumps of data coming in from the bench routes server, it makes sense to cache responses in the browser. React query seems to be the best out there for handling such cases along with other customizations as well. This task also involves integrations testing once the service is in place.
 
-## Make Bench-Routes run on Windows
+## Dedicated insights to individual route entries
 
-**Mentors:**
+**Mentors:** Aquib Baig, Muskan Khedia
+
+**Required skills:** React, Golang
+
+**Explanation:** We have a very simple interface in the dashboard that lets users select a particular route in the left panel and view insights on the right. We'd want to take this to a new level by giving each route its own page. This page contains data tailored to this route along with insights. This task involves creating/editing API endpoints in the bench routes server and creating views on the dashboard.
+
+## Implement the alerting service
+
+**Mentors:** Muskan Khedia
 
 **Required skills:** Golang
 
-**Explanation:** Bench-Routes currently runs well on Linux and Mac distributions. But the same is not true. It will be nice for the project to support running on a Windows environment. This will require thorough research of unsupported parts in Windows done by Bench-Routes and re-writing those components to run on Windows natively.
-
-## Make current metrics work on more OS platforms
-
-**Mentors:** Harkishen-Singh
-
-**Required skills:** Golang
-
-**Explanation:** Bench-Routes uses custom metrics to get information on the host system. This works well for Linux only. Metrics should be made supported on other OS systems like Mac and Windows. A way to do this would be using a cross-compatible library than running shell commands in the shell. If some metric does not work on a system, then it should not block Bench-Routes, rather warn and move ahead.
+**Explanation:** Bench routes will keep monitoring your routes and you get insights in real time. We need a flexible alerting service which can update the user when certain actions are triggered. (For example: when ping to a certain route exceeds a certain value).
 
 ## Mentors Contact Info:
 
