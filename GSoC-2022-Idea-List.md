@@ -8,6 +8,8 @@ This document aims to cover the ideas that are participating in Google Summer of
 
 ## Update data fetching service using react query
 
+**Project Type:** Medium-Sized (175 hours)
+
 **Mentors:** Muskan Khedia, Aquib Baig
 
 **Required skills:** React
@@ -15,6 +17,7 @@ This document aims to cover the ideas that are participating in Google Summer of
 **Explanation:** Currently, we have a reusable fetch service for data-fetching in the dashboard. Since we would deal with large lumps of data coming in from the bench routes server, it makes sense to cache responses in the browser. React query seems to be the best out there for handling such cases along with other customizations as well. This task also involves integrations testing once the service is in place.
 
 ## Dedicated insights to individual route entries
+**Project Type:** Large-Sized (350 hours)
 
 **Mentors:** Aquib Baig, Muskan Khedia
 
@@ -23,6 +26,8 @@ This document aims to cover the ideas that are participating in Google Summer of
 **Explanation:** We have a very simple interface in the dashboard that lets users select a particular route in the left panel and view insights on the right. We'd want to take this to a new level by giving each route its own page. This page contains data tailored to this route along with insights. This task involves creating/editing API endpoints in the bench routes server and creating views on the dashboard.
 
 ## Implement the alerting service
+
+**Project Type:** Large-Sized (350 hours)
 
 **Mentors:** Muskan Khedia
 
